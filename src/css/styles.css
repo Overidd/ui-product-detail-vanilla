@@ -1,0 +1,10 @@
+body {
+    width: 100%;
+    min-height: 100dvb;
+    display: flex;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+}
